@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useRef } from "react";
+import { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { useSearchParams } from "next/navigation";
 import { Card, CardContent } from "@/components/ui/card";
@@ -39,7 +39,7 @@ export default function NewYearGreetingCard() {
 		: getMessageForName(name, defaultMessages);
 
 	return (
-		<div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 p-6 overflow-hidden">
+		<div className="min-h-screen flex items-center justify-center bg-linear-to-br from-indigo-600 via-purple-600 to-pink-500 p-6 overflow-hidden">
 			{!opened && (
 				<motion.div
 					onClick={() => {
